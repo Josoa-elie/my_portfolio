@@ -1,0 +1,95 @@
+diff --git a/css/projets.css b/css/projets.css
+index 62a0794..6c3008d 100644
+--- a/css/projets.css
++++ b/css/projets.css
+@@ -925,4 +925,16 @@ body::after {
+     body {
+         font-size: 1.1rem;
+     }
+-}
+\ No newline at end of file
++}
++/* Cartes modernes */
++.projects__grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
++.project-card { background: var(--c-bg); border: 1px solid var(--c-border2); border-radius: 0; transition: border-color .2s; }
++.project-card:hover, .project-card:focus-within { border-color: var(--c-text); transform: none; box-shadow: none; }
++.project-card__thumb img { filter: grayscale(1); transition: filter .3s; }
++.project-card:hover img, .project-card:focus-within img { filter: none; }
++.project-card__overlay { inset: auto 0 0 0; opacity: 1; flex-direction: row; justify-content: flex-start; padding: .75rem; background: linear-gradient(transparent, rgba(0,0,0,.85)); }
++.overlay-btn { border-radius: 0; transform: none; }
++.overlay-btn--secondary { background: #000; color: #fff; }
++.project-card__body { border-top: 1px dotted var(--c-border); }
++.stack-tag { border-radius: 0; background: transparent; border: 1px solid var(--c-border2); color: var(--c-text); }
++@media (max-width: 700px) { .projects__grid { grid-template-columns: 1fr; } }
+diff --git a/page/projets.html b/page/projets.html
+index e36c979..a156cad 100644
+--- a/page/projets.html
++++ b/page/projets.html
+@@ -66,7 +66,7 @@
+       <div class="container">
+         <div class="projects__grid" id="grid">
+           <!-- ── Projet 1 : App de gestion ── -->
+-          <article class="project-card stagger" data-cat="academique">
++          <article class="project-card project-card--featured stagger" data-cat="academique">
+             <div class="project-card__thumb">
+               <div class="thumb-bg thumb-bg--db"></div>
+               <div class="project-card__thumb-inner">
+@@ -83,11 +83,7 @@
+                 <h2 class="project-card__title">Système de gestion de vente & stock de pièce automobile</h2>
+                 <span class="project-card__year">2026</span>
+               </div>
+-              <p class="project-card__desc">
+-                Application web complète permettant la gestion des stocks et ventes des pièces auto d'un garage fictif. Interface admin sécurisée,
+-                authentification par rôles, recherche avancée et génération d'une facture PDF.
+-                Projet de fin d'année développé par moi même.
+-              </p>
++              <p class="project-card__desc">Suivre les stocks et les ventes de pièces auto d’un garage fictif. Interface admin sécurisée, rôles, recherche avancée et facture PDF. Projet de fin d’année réalisé seule.</p>
+               <div class="project-card__stack">
+                 <span class="stack-tag">Laravel</span>
+                 <span class="stack-tag">PHP</span>
+@@ -114,9 +110,7 @@
+                 <h2 class="project-card__title">Système de gestion d'absence des etudiants</h2>
+                 <span class="project-card__year">2026</span>
+               </div>
+-              <p class="project-card__desc">
+-                Application desktop permettant la gestion des absences des etudiants dans une etablissement
+-              </p>
++              <p class="project-card__desc">Centraliser le suivi des absences des étudiants d’un établissement, dans une application desktop en Java.</p>
+               <div class="project-card__stack">
+                 <span class="stack-tag">Java</span>
+                 <span class="stack-tag">FXML</span>
+@@ -145,9 +139,7 @@
+                 </h2>
+                 <span class="project-card__year">2026</span>
+               </div>
+-              <p class="project-card__desc">
+-                Volanao est une application fullstack de gestion de budget personnel. Elle permet aux utilisateurs de catégoriser leurs dépenses, de fixer des limites par catégorie et de suivre leur reste à vivre en temps réel via un dashboard visuel. Développée avec Django REST Framework côté backend et React + Tailwind + DaisyUI côté frontend, avec authentification JWT et isolation des données par utilisateur.
+-              </p>
++              <p class="project-card__desc">Garder la maîtrise de son budget : catégories, limites de dépenses et reste à vivre en temps réel sur un tableau de bord. API Django REST, interface React, connexion JWT.</p>
+               <div class="project-card__stack">
+                 <span class="stack-tag">Django</span>
+                 <span class="stack-tag">React</span>
+@@ -175,11 +167,7 @@
+                 <h2 class="project-card__title">Site vitrine pour une PME locale</h2>
+                 <span class="project-card__year">2025</span>
+               </div>
+-              <p class="project-card__desc">
+-                Conception et développement d'un site de présentation pour une entreprise locale.
+-                Design personnalisé, formulaire de contact fonctionnel et optimisation responsive
+-                pour tous les appareils.
+-              </p>
++              <p class="project-card__desc">Donner une vitrine en ligne à une entreprise locale : design personnalisé, formulaire de contact et affichage adapté au mobile.</p>
+               <div class="project-card__stack">
+                 <span class="stack-tag">HTML5</span>
+                 <span class="stack-tag">CSS3</span>
+@@ -207,9 +195,7 @@
+                 <h2 class="project-card__title">Conception et développement de mon Portfolio</h2>
+                 <span class="project-card__year">2026</span>
+               </div>
+-              <p class="project-card__desc">
+-                Conception et développement de mon portfolio pour présenter mes services et mes réalisation.
+-              </p>
++              <p class="project-card__desc">Présenter mon parcours, mes compétences et mes projets sur un site conçu et développé à la main.</p>
+               <div class="project-card__stack">
+                 <span class="stack-tag">HTML5</span>
+                 <span class="stack-tag">CSS3</span>
