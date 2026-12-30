@@ -130,7 +130,7 @@ button {
     align-items: center;
     gap: .4rem;
     background: var(--c-accent);
-    color: #0a0c10 !important;
+    color: #000000 !important;
     font-weight: 700 !important;
     font-size: .75rem !important;
     letter-spacing: .09em;
@@ -196,8 +196,8 @@ button {
     position: fixed;
     inset: 0;
     background-image:
-        linear-gradient(rgba(0, 220, 150, .03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 220, 150, .03) 1px, transparent 1px);
+        linear-gradient(rgba(255, 255, 255, .03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .03) 1px, transparent 1px);
     background-size: 60px 60px;
     pointer-events: none;
     z-index: 0;
@@ -292,7 +292,7 @@ button {
 
 .btn-outline:hover {
     background: var(--c-accent);
-    color: #0a0c10;
+    color: #000000;
 }
 
 .socials {
@@ -315,7 +315,7 @@ button {
 .socials a:hover {
     border-color: var(--c-accent);
     color: var(--c-accent);
-    background: rgba(0, 220, 150, .07);
+    background: rgba(255, 255, 255, .07);
 }
 
 /* ─── Stats strip ─────────────────────────────────────── */
@@ -381,13 +381,13 @@ button {
 }
 
 .ring--1 {
-    border: 1.5px dashed rgba(0, 220, 150, .45);
+    border: 1.5px dashed rgba(255, 255, 255, .45);
     animation: spin 14s linear infinite;
 }
 
 .ring--2 {
     inset: 14px;
-    border: 1px dashed rgba(0, 220, 150, .18);
+    border: 1px dashed rgba(255, 255, 255, .18);
     animation: spin 20s linear infinite reverse;
 }
 
@@ -426,8 +426,8 @@ button {
     overflow: hidden;
     position: relative;
     z-index: 2;
-    border: 3px solid rgba(0, 220, 150, .25);
-    box-shadow: 0 0 40px rgba(0, 220, 150, .1), inset 0 0 30px rgba(0, 0, 0, .3);
+    border: 3px solid rgba(255, 255, 255, .25);
+    box-shadow: 0 0 40px rgba(255, 255, 255, .1), inset 0 0 30px rgba(0, 0, 0, .3);
 }
 
 .photo img {
@@ -445,7 +445,7 @@ button {
     width: 55%;
     height: 55%;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(0, 220, 150, .14), transparent 70%);
+    background: radial-gradient(circle, rgba(255, 255, 255, .14), transparent 70%);
     z-index: 0;
 }
 
