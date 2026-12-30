@@ -12,18 +12,6 @@ html {
 }
 
 :root {
-    --c-bg: #0a0c10;
-    --c-surface: #111318;
-    --c-card: #161920;
-    --c-border: rgba(0, 220, 150, 0.12);
-    --c-border2: rgba(0, 220, 150, 0.06);
-    --c-accent: #00dc96;
-    --c-accent2: #00a8ff;
-    --c-text: #dce3ef;
-    --c-muted: #5a6278;
-    --c-dim: #2a2f3d;
-    --ff-mono: 'JetBrains Mono', monospace;
-    --ff-body: 'Outfit', sans-serif;
     --nav-h: 68px;
     --max-w: 1750px;
     --px: clamp(1.2rem, 5vw, 5rem);
@@ -67,8 +55,8 @@ body::before {
     position: fixed;
     inset: 0;
     background-image:
-        linear-gradient(rgba(0, 220, 150, .025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 220, 150, .025) 1px, transparent 1px);
+        linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .025) 1px, transparent 1px);
     background-size: 60px 60px;
     pointer-events: none;
     z-index: 0;
@@ -187,7 +175,7 @@ body::after {
     align-items: center;
     gap: .4rem;
     background: var(--c-accent);
-    color: #0a0c10 !important;
+    color: #000000 !important;
     font-weight: 700 !important;
     font-size: .75rem !important;
     letter-spacing: .09em;
@@ -359,7 +347,7 @@ body::after {
     font-family: var(--ff-mono);
     font-size: 3.5rem;
     font-weight: 700;
-    color: rgba(0, 220, 150, .06);
+    color: rgba(255, 255, 255, .06);
     position: absolute;
     top: 1rem;
     right: 1.5rem;
@@ -369,7 +357,7 @@ body::after {
 }
 
 .service-card:hover .service-card__num {
-    color: rgba(0, 220, 150, .1);
+    color: rgba(255, 255, 255, .1);
 }
 
 .service-card__icon {
@@ -381,14 +369,14 @@ body::after {
     align-items: center;
     justify-content: center;
     color: var(--c-accent);
-    background: rgba(0, 220, 150, .05);
+    background: rgba(255, 255, 255, .05);
     margin-bottom: 1.4rem;
     transition: border-color .3s, background .3s;
 }
 
 .service-card:hover .service-card__icon {
-    border-color: rgba(0, 220, 150, .3);
-    background: rgba(0, 220, 150, .1);
+    border-color: rgba(255, 255, 255, .3);
+    background: rgba(255, 255, 255, .1);
 }
 
 .service-card__title {
@@ -421,7 +409,7 @@ body::after {
     border: 1px solid var(--c-border);
     border-radius: 99px;
     padding: .2rem .7rem;
-    background: rgba(0, 220, 150, .04);
+    background: rgba(255, 255, 255, .04);
 }
 
 /* Responsive services grid */
@@ -532,7 +520,7 @@ body::after {
 }
 
 .tech-item:hover {
-    border-color: rgba(0, 220, 150, .3);
+    border-color: rgba(255, 255, 255, .3);
     background: #1a1f28;
     transform: translateY(-3px);
 }
@@ -556,7 +544,7 @@ body::after {
     align-items: center;
     justify-content: center;
     border-radius: 6px;
-    background: rgba(0, 220, 150, .07);
+    background: rgba(255, 255, 255, .07);
     flex-shrink: 0;
 }
 
@@ -637,7 +625,7 @@ body::after {
     align-items: center;
     gap: .5rem;
     background: var(--c-accent);
-    color: #0a0c10;
+    color: #000000;
     font-weight: 700;
     font-size: .82rem;
     letter-spacing: .08em;
